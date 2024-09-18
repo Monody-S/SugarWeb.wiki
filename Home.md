@@ -1,3 +1,6 @@
+该wiki已严重过期（一年前）
+现在Sugar有官方版本，详见[芳糖助手_SugarPublic](https://bot.q.qq.com/s/3ewpir2j0?id=102070088)
+
 # 欢迎使用Sugar！
 > 该wiki用于引导各位Sugar用户正确，高效的使用机器人Sugar，并简单介绍Sugar
 
